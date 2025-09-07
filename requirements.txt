@@ -1,4 +1,4 @@
-azure-search-documents>=11.6.0
+azure-search-documents>=11.5.3,<11.6.0
 azure-identity>=1.17.0
 python-dotenv>=1.0.1
 pandas>=2.2.2
