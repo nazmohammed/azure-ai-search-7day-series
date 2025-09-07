@@ -1,0 +1,38 @@
+[
+  {
+    "hotelId": "1",
+    "name": "Seaside Boutique",
+    "description": "A boutique hotel steps from the beach with family-friendly pool and spa.",
+    "rating": 4.6,
+    "location": "POINT(-122.3419 47.6097)",
+    "tags": [
+      "beach",
+      "family",
+      "spa"
+    ]
+  },
+  {
+    "hotelId": "2",
+    "name": "Downtown Skyline",
+    "description": "Modern business hotel in the city center with rooftop lounge and fast Wi\u2011Fi.",
+    "rating": 4.2,
+    "location": "POINT(-122.3321 47.6062)",
+    "tags": [
+      "business",
+      "rooftop",
+      "wifi"
+    ]
+  },
+  {
+    "hotelId": "3",
+    "name": "Mountain Retreat",
+    "description": "Quiet retreat near hiking trails, rustic cabins, and panoramic views.",
+    "rating": 4.8,
+    "location": "POINT(-121.9700 47.5301)",
+    "tags": [
+      "hiking",
+      "nature",
+      "cabins"
+    ]
+  }
+]

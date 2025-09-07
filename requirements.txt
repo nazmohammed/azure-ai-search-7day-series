@@ -1,0 +1,7 @@
+azure-search-documents>=11.6.0
+azure-identity>=1.17.0
+python-dotenv>=1.0.1
+pandas>=2.2.2
+jupyterlab>=4.2.0
+requests>=2.32.0
+Pillow>=10.3.0

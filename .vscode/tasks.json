@@ -1,0 +1,36 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Create venv & install",
+      "type": "shell",
+      "command": "python -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt",
+      "problemMatcher": []
+    },
+    {
+      "label": "00: Setup",
+      "type": "shell",
+      "command": ". .venv/bin/activate && python scripts/00_setup_service.py"
+    },
+    {
+      "label": "01: Full-text index",
+      "type": "shell",
+      "command": ". .venv/bin/activate && python scripts/01_create_index_fulltext.py"
+    },
+    {
+      "label": "02: Vector index",
+      "type": "shell",
+      "command": ". .venv/bin/activate && python scripts/02_create_index_vector.py"
+    },
+    {
+      "label": "03: Hybrid query",
+      "type": "shell",
+      "command": ". .venv/bin/activate && python scripts/03_hybrid_query.py"
+    },
+    {
+      "label": "04: Semantic ranking",
+      "type": "shell",
+      "command": ". .venv/bin/activate && python scripts/04_semantic_ranking.py"
+    }
+  ]
+}
